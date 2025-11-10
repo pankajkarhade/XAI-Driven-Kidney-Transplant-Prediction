@@ -1,0 +1,2249 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XAI Kidney Care Center - Advanced AI-Driven Kidney Solutions</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #e8f4fd 0%, #ffffff 100%);
+            min-height: 100%;
+        }
+        
+        html {
+            height: 100%;
+            scroll-behavior: smooth;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1976d2;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+
+        .nav-menu a:hover {
+            color: #1976d2;
+            background: rgba(25, 118, 210, 0.1);
+        }
+
+        .nav-highlight {
+            background: linear-gradient(45deg, #1976d2, #42a5f5) !important;
+            color: white !important;
+            box-shadow: 0 0 20px rgba(25, 118, 210, 0.5);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 20px rgba(25, 118, 210, 0.5); }
+            to { box-shadow: 0 0 30px rgba(25, 118, 210, 0.8); }
+        }
+
+        .nav-highlight:hover {
+            background: linear-gradient(45deg, #1565c0, #1976d2) !important;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 140px 0 100px;
+            background: linear-gradient(135deg, #e8f4fd 0%, #bbdefb 50%, #ffffff 100%);
+            min-height: 85%;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .project-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: #1565c0;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+            padding-top: 0.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #2e7d32;
+            margin-bottom: 1.5rem;
+            line-height: 1.4;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button.primary {
+            background: linear-gradient(45deg, #1976d2, #42a5f5);
+            color: white;
+            box-shadow: 0 4px 15px rgba(25, 118, 210, 0.3);
+        }
+
+        .cta-button.secondary {
+            background: white;
+            color: #1976d2;
+            border: 2px solid #1976d2;
+            box-shadow: 0 4px 15px rgba(25, 118, 210, 0.1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+        }
+
+        .cta-button.primary:hover {
+            box-shadow: 0 8px 25px rgba(25, 118, 210, 0.4);
+        }
+
+        .cta-button.secondary:hover {
+            background: #f5f5f5;
+            box-shadow: 0 8px 25px rgba(25, 118, 210, 0.2);
+        }
+
+        .metrics-row {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .metric {
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1976d2;
+            margin-bottom: 0.25rem;
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .metric-badge {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .xai-features {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid #2e7d32;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 0.5rem 0;
+            color: #2e7d32;
+            font-size: 1.1rem;
+        }
+
+        .feature-card p {
+            margin: 0;
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .xai-factors {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+        }
+
+        .factor {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .factor.positive {
+            background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+            color: #2e7d32;
+        }
+
+        .factor.negative {
+            background: linear-gradient(135deg, #ffebee, #ffcdd2);
+            color: #d32f2f;
+        }
+
+        .factor-icon {
+            font-size: 1.2rem;
+            font-weight: 700;
+            width: 20px;
+            text-align: center;
+        }
+
+        .factor-text {
+            flex: 1;
+        }
+
+        .xai-capabilities {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .capability {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.75rem;
+            background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+            border-radius: 10px;
+        }
+
+        .capability-badge {
+            background: linear-gradient(45deg, #7b1fa2, #9c27b0);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            min-width: 70px;
+            text-align: center;
+        }
+
+        .capability-text {
+            color: #4a148c;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+            background: white;
+            margin: 2rem 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .section:nth-child(even) {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #1565c0;
+            margin-bottom: 3rem;
+        }
+
+        /* Dashboard Section */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid #e3f2fd;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .dashboard-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1976d2;
+            margin-bottom: 0.5rem;
+        }
+
+        .dashboard-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Kidney Function Section */
+        .kidney-function-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .kidney-animation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .kidney-svg {
+            width: 300px;
+            height: 300px;
+        }
+
+        .kidney-functions {
+            list-style: none;
+            padding: 0;
+        }
+
+        .kidney-functions li {
+            background: #f8f9fa;
+            margin: 1rem 0;
+            padding: 1rem;
+            border-radius: 10px;
+            border-left: 4px solid #1976d2;
+            font-weight: 500;
+        }
+
+        /* Dialysis Section */
+        .dialysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .dialysis-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid #e3f2fd;
+        }
+
+        .dialysis-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .dialysis-image {
+            margin-bottom: 1rem;
+        }
+
+        .dialysis-svg {
+            width: 150px;
+            height: 150px;
+        }
+
+        /* Roadmap Section */
+        .roadmap-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .roadmap-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #1976d2;
+            transform: translateX(-50%);
+        }
+
+        .roadmap-step {
+            display: flex;
+            align-items: center;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .roadmap-step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .roadmap-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            width: 45%;
+            margin: 0 2rem;
+        }
+
+        .roadmap-number {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1976d2;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            z-index: 1;
+        }
+
+        /* Government Resources */
+        .gov-resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .gov-resource-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid #e3f2fd;
+        }
+
+        .gov-resource-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .gov-link {
+            display: inline-block;
+            background: #1976d2;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .gov-link:hover {
+            background: #1565c0;
+        }
+
+        /* Limitations Section */
+        .limitations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .limitation-card {
+            background: #fff3e0;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .limitation-card h3 {
+            color: #e65100;
+            margin-bottom: 1rem;
+        }
+
+        /* Tests Section */
+        .tests-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .tests-table th,
+        .tests-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .tests-table th {
+            background: #1976d2;
+            color: white;
+            font-weight: 600;
+        }
+
+        .tests-table tr:hover {
+            background: #f5f5f5;
+        }
+
+        /* Knowledge Hub */
+        .knowledge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .video-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .video-link {
+            display: inline-block;
+            background: linear-gradient(45deg, #1976d2, #42a5f5);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(25, 118, 210, 0.3);
+        }
+
+        .video-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 118, 210, 0.4);
+        }
+
+        /* Risk Predictor Section */
+        .predictor-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e3f2fd 50%, #ffffff 100%);
+            border: 2px solid #1976d2;
+            box-shadow: 0 10px 40px rgba(25, 118, 210, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .predictor-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(25, 118, 210, 0.05) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .predictor-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .predictor-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .predictor-inputs {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e3f2fd;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .input-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 0.5rem;
+        }
+
+        .input-group label {
+            font-weight: 600;
+            color: #1565c0;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .input-group input,
+        .input-group select {
+            padding: 0.75rem;
+            border: 2px solid #e3f2fd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus {
+            outline: none;
+            border-color: #1976d2;
+            box-shadow: 0 0 10px rgba(25, 118, 210, 0.2);
+        }
+
+        .predictor-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .recalculate-btn,
+        .download-btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .recalculate-btn {
+            background: linear-gradient(45deg, #1976d2, #42a5f5);
+            color: white;
+            box-shadow: 0 4px 15px rgba(25, 118, 210, 0.3);
+        }
+
+        .recalculate-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 118, 210, 0.4);
+        }
+
+        .download-btn {
+            background: linear-gradient(45deg, #2e7d32, #4caf50);
+            color: white;
+            box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+        }
+
+        .predictor-results {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e3f2fd;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .results-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .result-card {
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 2px solid;
+        }
+
+        .result-card.survival {
+            background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+            border-color: #2e7d32;
+        }
+
+        .result-card.complication {
+            background: linear-gradient(135deg, #fff3e0, #ffcc80);
+            border-color: #f57c00;
+        }
+
+        .result-card h3 {
+            margin: 0 0 1rem 0;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .result-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-card.survival .result-value {
+            color: #2e7d32;
+        }
+
+        .result-card.complication .result-value {
+            color: #f57c00;
+        }
+
+        .result-note {
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contributions-section,
+        .xai-graph-section,
+        .interpretation-section,
+        .glossary-section {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 4px solid #1976d2;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .contributions-section h3,
+        .xai-graph-section h3,
+        .interpretation-section h3,
+        .glossary-section h3 {
+            color: #1565c0;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .contributions-note,
+        .xai-note {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .contributions-chart,
+        .xai-chart {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 1px solid #e0e0e0;
+            overflow-x: auto;
+        }
+
+        .factor-bar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            background: #f5f5f5;
+            border: 1px solid #e0e0e0;
+            min-height: 40px;
+        }
+
+        .factor-label {
+            flex: 1;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #333;
+            word-wrap: break-word;
+            margin-right: 1rem;
+        }
+
+        .factor-value {
+            font-weight: 600;
+            min-width: 60px;
+            text-align: right;
+            font-size: 0.9rem;
+        }
+
+        .factor-bar.positive .factor-value {
+            color: #2e7d32;
+        }
+
+        .factor-bar.negative .factor-value {
+            color: #d32f2f;
+        }
+
+        .factor-visual {
+            width: 100px;
+            height: 20px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            position: relative;
+            margin: 0 1rem;
+        }
+
+        .factor-visual-bar {
+            height: 100%;
+            border-radius: 10px;
+            position: absolute;
+            top: 0;
+        }
+
+        .interpretation-content {
+            line-height: 1.6;
+        }
+
+        .interpretation-content ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .interpretation-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .glossary-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .glossary-item {
+            padding: 1.25rem;
+            background: white;
+            border-radius: 12px;
+            border-left: 4px solid #1976d2;
+            line-height: 1.6;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .team-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1976d2, #42a5f5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1rem;
+        }
+
+        /* Actual image for team avatars (uses Flask static files) */
+        .team-avatar-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 1rem;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            border: 3px solid rgba(255,255,255,0.85);
+        }
+        .team-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .team-links a {
+            display: inline-block;
+            background: #f8f9fa;
+            color: #1976d2;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            text-align: center;
+            border: 1px solid #e3f2fd;
+        }
+
+        .team-links a:hover {
+            background: #1976d2;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+        }
+
+
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1565c0, #1976d2);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .disclaimer {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .hero {
+                padding: 120px 0 80px;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .hero-text h1 {
+                font-size: 1.9rem;
+                line-height: 1.2;
+            }
+
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+
+            .kidney-function-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .roadmap-timeline::before {
+                left: 20px;
+            }
+
+            .roadmap-step {
+                flex-direction: row !important;
+                padding-left: 50px;
+            }
+
+            .roadmap-content {
+                width: 100%;
+                margin: 0;
+            }
+
+            .roadmap-number {
+                left: 20px;
+            }
+
+            .section {
+                margin: 1rem 0;
+                padding: 40px 0;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .input-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .results-summary {
+                grid-template-columns: 1fr;
+            }
+
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .predictor-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .factor-visual {
+                width: 80px;
+                margin: 0 0.5rem;
+            }
+
+            .factor-label {
+                font-size: 0.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .hero {
+                padding: 110px 0 70px;
+            }
+
+            .hero-text h1 {
+                font-size: 1.6rem;
+                line-height: 1.3;
+                margin-bottom: 1rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+                margin-bottom: 1rem;
+            }
+
+            .hero-description {
+                font-size: 0.95rem;
+                margin-bottom: 2rem;
+            }
+
+            .kidney-hero-graphic {
+                width: 250px;
+                height: 250px;
+            }
+
+            .section {
+                padding: 30px 0;
+            }
+
+            .tests-table {
+                font-size: 0.8rem;
+            }
+
+            .tests-table th,
+            .tests-table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body><!-- Header -->
+  <header class="header">
+   <div class="container">
+    <nav class="nav-container"><a href="#home" class="logo" id="site-title">X-AI Kidney Transplant Predictor</a>
+     <ul class="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#risk-predictor" class="nav-highlight">🎯 Try Risk Predictor</a></li>
+      <li><a href="#kidney-function">Kidney Function</a></li>
+      <li><a href="#dialysis">Dialysis</a></li>
+      <li><a href="#roadmap">Care Roadmap</a></li>
+      <li><a href="#gov-resources">Gov Resources</a></li>
+      <li><a href="#limitations">Limitations</a></li>
+      <li><a href="#tests">Tests</a></li>
+      <li><a href="#knowledge">Knowledge Hub</a></li>
+      <li><a href="#team">Team</a></li>
+     </ul>
+    </nav>
+   </div>
+  </header><!-- Hero Section -->
+  <section id="home" class="hero">
+   <div class="container">
+    <div class="hero-content">
+     <div class="hero-text">
+      <h1 id="project-title">XAI-Driven Kidney Transplant Prediction (X-AI)</h1>
+      <h2 id="hero-subtitle" class="hero-subtitle">Explainable AI Revolutionizing Kidney Transplants</h2>
+      <p class="hero-description">See clearly to save lives. Our XAI engine estimates graft survival and complication risks with transparent factor-by-factor explanations.</p>
+      <div class="cta-buttons"><a href="#risk-predictor" class="cta-button primary">Try Risk Predictor</a> <a href="#roadmap" class="cta-button secondary">View Care Roadmap</a>
+      </div>
+      <div class="metrics-row">
+       <div class="metric">
+        <div class="metric-value">
+         0.089
+        </div>
+        <div class="metric-label">
+         MSE (graft)
+        </div>
+       </div>
+       <div class="metric">
+        <div class="metric-value">
+         0.085
+        </div>
+        <div class="metric-label">
+         MSE (complications)
+        </div>
+       </div>
+       <div class="metric">
+        <div class="metric-badge">
+         SHAP‑style
+        </div>
+        <div class="metric-label">
+         Transparency
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="hero-visual">
+      <div class="xai-features">
+       <div class="xai-factors">
+        <div class="factor positive"><span class="factor-icon">+</span> <span class="factor-text">ABO compatibility</span>
+        </div>
+        <div class="factor positive"><span class="factor-icon">+</span> <span class="factor-text">HLA typing</span>
+        </div>
+        <div class="factor negative"><span class="factor-icon">−</span> <span class="factor-text">Recipient age</span>
+        </div>
+        <div class="factor negative"><span class="factor-icon">−</span> <span class="factor-text">Dialysis time</span>
+        </div>
+       </div>
+       <div class="xai-capabilities">
+        <div class="capability">
+         <div class="capability-badge">
+          SHAP‑style
+         </div>
+         <div class="capability-text">
+          See why risk goes up or down
+         </div>
+        </div>
+        <div class="capability">
+         <div class="capability-badge">
+          What‑if
+         </div>
+         <div class="capability-text">
+          Compare scenarios side‑by‑side
+         </div>
+        </div>
+        <div class="capability">
+         <div class="capability-badge">
+          Audit‑ready
+         </div>
+         <div class="capability-text">
+          Share concise rationale
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Risk Predictor Section -->
+  <section id="risk-predictor" class="section predictor-section">
+   <div class="container">
+    <h2 class="section-title">🎯 XAI-Driven Kidney Transplant Predictor</h2>
+    <p class="predictor-subtitle">Enter donor and recipient details to estimate graft survival and complication risks. Transparent, additive contributions explain how each factor influences the prediction.</p>
+    <div class="predictor-container"><!-- Input Form -->
+     <div class="predictor-inputs">
+      <div class="input-grid">
+       <div class="input-group"><label for="donor-age">Donor age</label> <input type="number" id="donor-age" value="35" min="18" max="70">
+       </div>
+       <div class="input-group"><label for="recipient-age">Recipient age</label> <input type="number" id="recipient-age" value="45" min="18" max="70">
+       </div>
+       <div class="input-group"><label for="donor-gfr">Donor GFR</label> <input type="number" id="donor-gfr" value="95" min="30" max="120">
+       </div>
+       <div class="input-group"><label for="hla-match">HLA match (0–6)</label> <input type="number" id="hla-match" value="4" min="0" max="6">
+       </div>
+       <div class="input-group"><label for="recipient-comorbidities">Recipient comorbidities</label> <select id="recipient-comorbidities"> <option value="None">None</option> <option value="Diabetes">Diabetes</option> <option value="Hypertension">Hypertension</option> <option value="Both">Both</option> </select>
+       </div>
+       <div class="input-group"><label for="previous-transplant">Previous transplant</label> <select id="previous-transplant"> <option value="No">No</option> <option value="Yes">Yes</option> </select>
+       </div>
+       <div class="input-group"><label for="donor-blood-type">Donor blood type</label> <select id="donor-blood-type"> <option value="O">O</option> <option value="A">A</option> <option value="B">B</option> <option value="AB">AB</option> </select>
+       </div>
+       <div class="input-group"><label for="recipient-blood-type">Recipient blood type</label> <select id="recipient-blood-type"> <option value="A">A</option> <option value="O">O</option> <option value="B">B</option> <option value="AB">AB</option> </select>
+       </div>
+       <div class="input-group"><label for="donor-hla">Donor HLA typing</label> <select id="donor-hla"> <option value="A1">A1</option> <option value="A2">A2</option> <option value="B1">B1</option> <option value="B2">B2</option> <option value="C1">C1</option> <option value="C2">C2</option> </select>
+       </div>
+       <div class="input-group"><label for="recipient-hla">Recipient HLA typing</label> <select id="recipient-hla"> <option value="A1">A1</option> <option value="A2">A2</option> <option value="B1">B1</option> <option value="B2">B2</option> <option value="C1">C1</option> <option value="C2">C2</option> </select>
+       </div>
+       <div class="input-group"><label for="donor-history">Donor medical history</label> <select id="donor-history"> <option value="Healthy">Healthy</option> <option value="Hypertension">Hypertension</option> <option value="Diabetes">Diabetes</option> <option value="Cardiovascular Issues">Cardiovascular Issues</option> </select>
+       </div>
+       <div class="input-group"><label for="donor-type">Donor type</label> <select id="donor-type"> <option value="Living">Living</option> <option value="Deceased">Deceased</option> </select>
+       </div>
+       <div class="input-group"><label for="dialysis-months">Months on dialysis</label> <input type="number" id="dialysis-months" value="10" min="0" max="120">
+       </div>
+      </div>
+      <div class="predictor-actions"><button class="recalculate-btn" onclick="recalculateRisk()">🔄 Recalculate</button> <button class="download-btn" onclick="downloadPDF()">📄 Download PDF Report</button>
+      </div>
+     </div><!-- Results -->
+     <div class="predictor-results">
+      <div class="results-summary">
+       <div class="result-card survival">
+        <h3>Estimated graft survival</h3>
+        <div class="result-value" id="survival-rate">
+         100%
+        </div>
+        <div class="result-note">
+         Higher is better
+        </div>
+       </div>
+       <div class="result-card complication">
+        <h3>Complication risk</h3>
+        <div class="result-value" id="complication-rate">
+         2%
+        </div>
+        <div class="result-note">
+         Lower is better
+        </div>
+       </div>
+      </div><!-- Factor Contributions Grid -->
+      <div class="results-grid">
+       <div class="contributions-section">
+        <h3>📊 Factor contributions (survival)</h3>
+        <p class="contributions-note">Positive bars increase survival, negative bars decrease it.</p>
+        <div class="contributions-chart" id="survival-contributions"><!-- Dynamic content will be inserted here -->
+        </div>
+       </div>
+       <div class="contributions-section">
+        <h3>📈 Factor contributions (complications)</h3>
+        <p class="contributions-note">Positive bars increase complications.</p>
+        <div class="contributions-chart" id="complication-contributions"><!-- Dynamic content will be inserted here -->
+        </div>
+       </div>
+      </div><!-- XAI Graph -->
+      <div class="xai-graph-section">
+       <h3>🎯 XAI graph (top contributions)</h3>
+       <p class="xai-note">Signed impact relative to baseline survival. Rightward bars increase survival; leftward decrease.</p>
+       <div class="xai-chart" id="xai-chart"><!-- Dynamic XAI chart will be inserted here -->
+       </div>
+      </div><!-- Interpretation -->
+      <div class="interpretation-section">
+       <h3>💡 Interpretation</h3>
+       <div class="interpretation-content">
+        <p><strong>Each bar shows how much a factor pushes the prediction from a transparent baseline.</strong> Larger absolute values have bigger influence. Positive values tend to be compatible biology (e.g., ABO/HLA) or favorable clinical context; negatives reflect added risk (age, comorbidities, prolonged dialysis).</p>
+        <ul>
+         <li><strong>Direction</strong> = benefit (green) vs risk (red); magnitude = strength of impact.</li>
+         <li><strong>Order</strong> = most impactful factors at the bottom; compare lengths to prioritize actions.</li>
+         <li><strong>Baseline</strong> is set in computeRisk; contributions sum to the final estimate.</li>
+        </ul>
+       </div>
+      </div><!-- Glossary -->
+      <div class="glossary-section">
+       <h3>📚 Glossary — inputs on this page</h3>
+       <div class="glossary-content">
+        <div class="glossary-item"><strong>ABO compatibility (e.g., O → A):</strong> Whether donor/recipient blood groups are compatible; incompatible pairs strongly reduce survival and increase complications.
+        </div>
+        <div class="glossary-item"><strong>HLA typing (e.g., A1 vs A2):</strong> Genetic markers used for immune matching; closer types lower rejection risk.
+        </div>
+        <div class="glossary-item"><strong>HLA match (4/6):</strong> Count of matched loci; higher is generally better.
+        </div>
+        <div class="glossary-item"><strong>GFR (95 mL/min):</strong> Filtration capacity; higher donor GFR indicates better baseline kidney function.
+        </div>
+        <div class="glossary-item"><strong>Time on dialysis (10 mo):</strong> Longer pre‑transplant dialysis can increase risk and reduce post‑transplant outcomes.
+        </div>
+        <div class="glossary-item"><strong>MSE reference:</strong> 0.089 (graft survival), 0.085 (complications). Lower is better; values shown are from internal validation on synthetic data and serve as model quality indicators only.
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Kidney Function Section -->
+  <section id="kidney-function" class="section">
+   <div class="container">
+    <h2 class="section-title">🫘 Kidney Function &amp; Health</h2>
+    <div class="kidney-function-content">
+     <div class="kidney-animation">
+      <svg class="kidney-svg" viewbox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><defs>
+        <lineargradient id="kidneyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+         <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+         <stop offset="100%" style="stop-color:#ee5a24;stop-opacity:1" />
+        </lineargradient>
+        <filter id="glow">
+         <fegaussianblur stddeviation="3" result="coloredBlur" />
+         <femerge>
+          <femergenode in="coloredBlur" />
+          <femergenode in="SourceGraphic" />
+         </femerge>
+        </filter>
+       </defs> <!-- Kidney Shape --> <path d="M150 50 C200 50, 250 100, 250 150 C250 200, 200 250, 150 250 C120 250, 100 230, 100 200 C100 180, 110 160, 130 150 C110 140, 100 120, 100 100 C100 70, 120 50, 150 50 Z" fill="url(#kidneyGradient)" filter="url(#glow)">
+        <animatetransform attributename="transform" type="scale" values="1;1.05;1" dur="2s" repeatcount="indefinite" />
+       </path> <!-- Filtration Animation --> <circle cx="180" cy="120" r="3" fill="#4ecdc4">
+        <animate attributename="cy" values="120;180;120" dur="3s" repeatcount="indefinite" />
+        <animate attributename="opacity" values="1;0.3;1" dur="3s" repeatcount="indefinite" />
+       </circle> <circle cx="200" cy="140" r="2" fill="#45b7d1">
+        <animate attributename="cy" values="140;200;140" dur="2.5s" repeatcount="indefinite" />
+        <animate attributename="opacity" values="1;0.3;1" dur="2.5s" repeatcount="indefinite" />
+       </circle> <circle cx="160" cy="160" r="2.5" fill="#96ceb4">
+        <animate attributename="cy" values="160;220;160" dur="3.5s" repeatcount="indefinite" />
+        <animate attributename="opacity" values="1;0.3;1" dur="3.5s" repeatcount="indefinite" />
+       </circle> <!-- Healthy Glow --> <circle cx="150" cy="150" r="80" fill="none" stroke="#4ecdc4" stroke-width="2" opacity="0.3">
+        <animate attributename="r" values="80;90;80" dur="4s" repeatcount="indefinite" />
+        <animate attributename="opacity" values="0.3;0.1;0.3" dur="4s" repeatcount="indefinite" />
+       </circle>
+      </svg>
+     </div>
+     <div>
+      <h3 style="color: #1565c0; margin-bottom: 2rem;">Essential Kidney Functions</h3>
+      <ul class="kidney-functions">
+       <li>🔄 <strong>Blood Filtration:</strong> Remove waste products and excess water from blood</li>
+       <li>⚖️ <strong>Fluid Balance:</strong> Regulate body fluid levels and electrolyte balance</li>
+       <li>🩸 <strong>Blood Pressure:</strong> Control blood pressure through hormone regulation</li>
+       <li>🦴 <strong>Bone Health:</strong> Activate vitamin D for calcium absorption</li>
+       <li>🔴 <strong>Red Blood Cells:</strong> Produce erythropoietin to stimulate RBC production</li>
+       <li>🧪 <strong>Acid-Base Balance:</strong> Maintain proper pH levels in the body</li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </section><!-- Dialysis Section -->
+  <section id="dialysis" class="section">
+   <div class="container">
+    <h2 class="section-title">🏥 Advanced Dialysis Solutions</h2>
+    <div class="dialysis-grid">
+     <div class="dialysis-card">
+      <div class="dialysis-image">
+       <svg class="dialysis-svg" viewbox="0 0 150 150" xmlns="http://www.w3.org/2000/svg"><!-- Hemodialysis Machine --> <rect x="20" y="30" width="110" height="80" rx="10" fill="#2c3e50" stroke="#34495e" stroke-width="2" /> <rect x="30" y="40" width="90" height="25" rx="5" fill="#3498db" /> <circle cx="45" cy="85" r="8" fill="#e74c3c" /> <circle cx="75" cy="85" r="8" fill="#27ae60" /> <circle cx="105" cy="85" r="8" fill="#f39c12" /> <!-- Blood tubes --> <path d="M45 93 Q60 110 80 120" stroke="#e74c3c" stroke-width="3" fill="none" /> <path d="M75 93 Q90 110 110 120" stroke="#27ae60" stroke-width="3" fill="none" /> <text x="75" y="140" text-anchor="middle" font-size="10" fill="#2c3e50">
+         External Machine
+        </text>
+       </svg>
+      </div>
+      <h3>Hemodialysis</h3>
+      <p>External machine that filters blood outside the body through an artificial kidney (dialyzer). Requires vascular access and is typically performed 3 times per week.</p>
+     </div>
+     <div class="dialysis-card">
+      <div class="dialysis-image">
+       <svg class="dialysis-svg" viewbox="0 0 150 150" xmlns="http://www.w3.org/2000/svg"><!-- Peritoneal Dialysis --> <ellipse cx="75" cy="75" rx="50" ry="35" fill="#ffeaa7" stroke="#fdcb6e" stroke-width="2" /> <circle cx="75" cy="75" r="25" fill="#fab1a0" opacity="0.7" /> <!-- Catheter --> <rect x="72" y="40" width="6" height="35" fill="#636e72" /> <circle cx="75" cy="35" r="5" fill="#2d3436" /> <!-- Fluid flow --> <circle cx="60" cy="70" r="3" fill="#74b9ff" opacity="0.8">
+         <animate attributename="opacity" values="0.8;0.3;0.8" dur="2s" repeatcount="indefinite" />
+        </circle> <circle cx="90" cy="80" r="3" fill="#74b9ff" opacity="0.6">
+         <animate attributename="opacity" values="0.6;0.3;0.6" dur="2.5s" repeatcount="indefinite" />
+        </circle> <text x="75" y="140" text-anchor="middle" font-size="10" fill="#2c3e50">
+         Internal Cavity
+        </text>
+       </svg>
+      </div>
+      <h3>Peritoneal Dialysis</h3>
+      <p>Uses the peritoneal cavity as a natural filter. Dialysis fluid is introduced through a catheter, allowing waste removal through the peritoneal membrane.</p>
+     </div>
+     <div class="dialysis-card">
+      <div class="dialysis-image">
+       <svg class="dialysis-svg" viewbox="0 0 150 150" xmlns="http://www.w3.org/2000/svg"><!-- Wearable Artificial Kidney --> <rect x="40" y="50" width="70" height="40" rx="20" fill="#6c5ce7" stroke="#5f3dc4" stroke-width="2" /> <rect x="50" y="60" width="50" height="20" rx="10" fill="#a29bfe" /> <!-- Belt/strap --> <rect x="20" y="65" width="110" height="10" rx="5" fill="#2d3436" /> <!-- Tubes --> <path d="M40 70 Q20 70 15 85" stroke="#e17055" stroke-width="3" fill="none" /> <path d="M110 70 Q130 70 135 85" stroke="#00b894" stroke-width="3" fill="none" /> <!-- Power indicator --> <circle cx="75" cy="70" r="3" fill="#00cec9">
+         <animate attributename="opacity" values="1;0.3;1" dur="1s" repeatcount="indefinite" />
+        </circle> <text x="75" y="140" text-anchor="middle" font-size="10" fill="#2c3e50">
+         Portable Device
+        </text>
+       </svg>
+      </div>
+      <h3>Wearable Artificial Kidney</h3>
+      <p>Revolutionary portable device that provides continuous dialysis. Lightweight, battery-powered system that allows patients to maintain normal daily activities.</p>
+     </div>
+     <div class="dialysis-card">
+      <div class="dialysis-image">
+       <svg class="dialysis-svg" viewbox="0 0 150 150" xmlns="http://www.w3.org/2000/svg"><!-- Bioartificial Kidney --> <rect x="30" y="40" width="90" height="60" rx="15" fill="#fd79a8" stroke="#e84393" stroke-width="2" /> <!-- Bio cells --> <circle cx="50" cy="60" r="6" fill="#00b894" opacity="0.8">
+         <animate attributename="r" values="6;8;6" dur="3s" repeatcount="indefinite" />
+        </circle> <circle cx="75" cy="70" r="7" fill="#00cec9" opacity="0.8">
+         <animate attributename="r" values="7;9;7" dur="2.5s" repeatcount="indefinite" />
+        </circle> <circle cx="100" cy="60" r="6" fill="#55a3ff" opacity="0.8">
+         <animate attributename="r" values="6;8;6" dur="3.5s" repeatcount="indefinite" />
+        </circle> <!-- Tech components --> <rect x="40" y="80" width="70" height="8" rx="4" fill="#2d3436" /> <rect x="45" y="82" width="60" height="4" rx="2" fill="#74b9ff" /> <text x="75" y="140" text-anchor="middle" font-size="10" fill="#2c3e50">
+         Bio + Artificial
+        </text>
+       </svg>
+      </div>
+      <h3>Bioartificial Kidney</h3>
+      <p>Cutting-edge technology combining living kidney cells with artificial filtration. Mimics natural kidney function more closely than traditional dialysis methods.</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Care Roadmap Section -->
+  <section id="roadmap" class="section">
+   <div class="container">
+    <h2 class="section-title">🗺️ Complete Kidney Care Roadmap</h2>
+    <div class="roadmap-timeline">
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       1
+      </div>
+      <div class="roadmap-content">
+       <h3>Early Detection &amp; Screening</h3>
+       <p><strong>Basic Level:</strong> Regular blood pressure checks, urine tests, and basic metabolic panels. Annual screening for high-risk patients.</p>
+       <p><strong>Advanced:</strong> GFR calculation, microalbumin testing, and comprehensive kidney function assessment.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       2
+      </div>
+      <div class="roadmap-content">
+       <h3>Risk Assessment &amp; Prevention</h3>
+       <p><strong>Basic Level:</strong> Lifestyle counseling, diabetes management, and blood pressure control.</p>
+       <p><strong>Advanced:</strong> Genetic testing, biomarker analysis, and personalized risk stratification using AI algorithms.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       3
+      </div>
+      <div class="roadmap-content">
+       <h3>Early Stage Management</h3>
+       <p><strong>Basic Level:</strong> Medication management, dietary modifications, and regular monitoring.</p>
+       <p><strong>Advanced:</strong> Precision medicine approaches, advanced imaging, and specialized nephrology care.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       4
+      </div>
+      <div class="roadmap-content">
+       <h3>Progressive Care Planning</h3>
+       <p><strong>Basic Level:</strong> Patient education, symptom management, and preparation for renal replacement therapy.</p>
+       <p><strong>Advanced:</strong> Multidisciplinary care teams, advanced care planning, and quality of life optimization.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       5
+      </div>
+      <div class="roadmap-content">
+       <h3>Renal Replacement Therapy</h3>
+       <p><strong>Basic Level:</strong> Traditional hemodialysis or peritoneal dialysis initiation and management.</p>
+       <p><strong>Advanced:</strong> Wearable artificial kidneys, bioartificial devices, and personalized dialysis protocols.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       6
+      </div>
+      <div class="roadmap-content">
+       <h3>Transplant Evaluation &amp; Surgery</h3>
+       <p><strong>Basic Level:</strong> Standard transplant evaluation, donor matching, and surgical procedures.</p>
+       <p><strong>Advanced:</strong> AI-powered compatibility prediction, minimally invasive techniques, and xenotransplantation research.</p>
+      </div>
+     </div>
+     <div class="roadmap-step">
+      <div class="roadmap-number">
+       7
+      </div>
+      <div class="roadmap-content">
+       <h3>Post-Transplant Care</h3>
+       <p><strong>Basic Level:</strong> Immunosuppressive management, infection prevention, and routine monitoring.</p>
+       <p><strong>Advanced:</strong> Personalized immunosuppression, biomarker monitoring, and long-term outcome optimization.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Government Resources Section -->
+  <section id="gov-resources" class="section">
+   <div class="container">
+    <h2 class="section-title">🏛️ Official Government Resources</h2>
+    <div class="gov-resources-grid">
+     <div class="gov-resource-card">
+      <h3>❤️ Organ Donor Registration</h3>
+      <p>Register to become an organ donor and help save lives. Official government registration portal.</p><a href="https://notto.mohfw.gov.in/" target="_blank" rel="noopener noreferrer" class="gov-link">Register Now</a>
+     </div>
+     <div class="gov-resource-card">
+      <h3>🏥 NOTTO ABDM Portal</h3>
+      <p>National Organ &amp; Tissue Transplant Organization portal for comprehensive transplant services and information.</p><a href="https://notto.abdm.gov.in/" target="_blank" rel="noopener noreferrer" class="gov-link">Visit Portal</a>
+     </div>
+     <div class="gov-resource-card">
+      <h3>🏛️ DGHS NOTTO</h3>
+      <p>Directorate General of Health Services - National Organ &amp; Tissue Transplant Organization official page.</p><a href="https://dghs.mohfw.gov.in/notto.php" target="_blank" rel="noopener noreferrer" class="gov-link">Visit DGHS</a>
+     </div>
+     <div class="gov-resource-card">
+      <h3>📱 NOTTO India Social</h3>
+      <p>Follow NOTTO India on Instagram for latest updates, awareness campaigns, and success stories.</p><a href="https://www.instagram.com/notto_india/?hl=en" target="_blank" rel="noopener noreferrer" class="gov-link">Follow Us</a>
+     </div>
+    </div>
+   </div>
+  </section><!-- Limitations Section -->
+  <section id="limitations" class="section">
+   <div class="container">
+    <h2 class="section-title">⚠️ What This App Will NOT Do</h2>
+    <div class="limitations-grid">
+     <div class="limitation-card">
+      <h3>⚖️ Legal &amp; Ethical Compliance</h3>
+      <p><strong>We strictly follow law and ethics to prevent organ trafficking and protect privacy.</strong></p><br>
+      <p>• <strong>No donor–recipient matchmaking, brokerage, or marketplace.</strong></p>
+      <p>• <strong>No collection, storage, or sharing of personally identifiable health data without explicit consent.</strong></p>
+      <p>• <strong>No facilitation of payments, inducements, or illegal organ trade.</strong></p>
+      <p>• <strong>No publication of donor/recipient identities or contact details.</strong></p>
+      <p>• <strong>No replacement for clinical judgment—this tool is informational only.</strong></p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Tests Section -->
+  <section id="tests" class="section">
+   <div class="container">
+    <h2 class="section-title">🧪 Kidney Function Tests</h2>
+    <table class="tests-table">
+     <thead>
+      <tr>
+       <th>Test</th>
+       <th>Typical Duration</th>
+       <th>Approx. Price (INR)</th>
+      </tr>
+     </thead>
+     <tbody>
+      <tr>
+       <td><strong>Complete blood count (CBC)</strong></td>
+       <td>2–4 hours</td>
+       <td>₹ 200–400</td>
+      </tr>
+      <tr>
+       <td><strong>Serum creatinine &amp; eGFR</strong></td>
+       <td>Same day</td>
+       <td>₹ 300–600</td>
+      </tr>
+      <tr>
+       <td><strong>Urinalysis (routine + microscopy)</strong></td>
+       <td>2–4 hours</td>
+       <td>₹ 150–350</td>
+      </tr>
+      <tr>
+       <td><strong>Blood group &amp; crossmatch</strong></td>
+       <td>Same day</td>
+       <td>₹ 700–1,500</td>
+      </tr>
+      <tr>
+       <td><strong>HLA typing (Class I/II)</strong></td>
+       <td>3–7 days</td>
+       <td>₹ 6,000–12,000</td>
+      </tr>
+      <tr>
+       <td><strong>Panel Reactive Antibody (PRA)</strong></td>
+       <td>2–5 days</td>
+       <td>₹ 3,000–7,000</td>
+      </tr>
+      <tr>
+       <td><strong>Viral serology (HBsAg, Anti‑HCV, HIV)</strong></td>
+       <td>Same day</td>
+       <td>₹ 800–1,800</td>
+      </tr>
+      <tr>
+       <td><strong>Chest X‑ray + ECG</strong></td>
+       <td>Same day</td>
+       <td>₹ 500–1,200</td>
+      </tr>
+      <tr>
+       <td><strong>Abdominal ultrasound / Doppler</strong></td>
+       <td>Same day</td>
+       <td>₹ 1,200–2,500</td>
+      </tr>
+      <tr>
+       <td><strong>CT angiography (if indicated)</strong></td>
+       <td>1 day</td>
+       <td>₹ 6,000–15,000</td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </section><!-- Knowledge Hub Section -->
+  <section id="knowledge" class="section">
+   <div class="container">
+    <h2 class="section-title">📚 Knowledge Hub - Expert Medical Videos</h2>
+    <div class="knowledge-grid">
+      <div class="video-card">
+        <h3>Understanding Chronic Kidney Disease</h3>
+        <p>Mayo Clinic experts explain the stages of CKD and early warning signs to watch for.</p>
+        <a href="https://youtu.be/OVk4YXwJp98?si=qGxXpQsBtCoInP6e" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Dialysis Options Explained</h3>
+        <p>Comprehensive overview of hemodialysis vs peritoneal dialysis from medical experts.</p>
+        <a href="https://youtu.be/SgBMoCArNak?si=Nrt5Qh5ztnUG9Zou" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>AI in Medical Diagnosis</h3>
+        <p>How artificial intelligence is revolutionizing medical diagnosis and treatment planning.</p>
+        <a href="https://youtu.be/FqsvgFTQv8w?si=PQ271d2xmz862L7O" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Kidney Function &amp; Health</h3>
+        <p>Educational video about how kidneys work and maintaining kidney health throughout life.</p>
+        <a href="https://youtu.be/FN3MFhYPWWo?si=W8WZeQabM4AmJfXb" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Kidney Transplant Process</h3>
+        <p>Step-by-step guide to kidney transplantation from evaluation to recovery.</p>
+        <a href="https://youtu.be/swnEQYLH9VU?si=dXFWStr3IhSUC_P9" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Living with Kidney Disease</h3>
+        <p>Patient stories and coping strategies from the National Kidney Foundation.</p>
+        <a href="https://youtu.be/-wbSgeYJFOo?si=vGeqqXjQOf9I8agD" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Kidney-Friendly Nutrition</h3>
+        <p>Dietary guidelines and nutrition tips for maintaining optimal kidney health.</p>
+        <a href="https://youtu.be/6gX2MdXOR5o?si=leT-3ZG7gCPugAbv" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Medical Technology Advances</h3>
+        <p>Latest developments in medical technology and bioengineering for organ replacement.</p>
+        <a href="https://youtu.be/QpBcAu7eFnU?si=fkdPqBlTE95nKB5i" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+      <div class="video-card">
+        <h3>Preventing Kidney Disease</h3>
+        <p>Prevention strategies and lifestyle modifications to protect your kidney health.</p>
+        <a href="https://youtu.be/iISB-b4Yv7w?si=I2mIxJJNPuVi7K_3" target="_blank" rel="noopener noreferrer" class="video-link">▶️ Watch Video</a>
+      </div>
+    </div>
+   </div>
+  </section><!-- Team Section -->
+  <section id="team" class="section">
+   <div class="container">
+    <h2 class="section-title">👥 Creators &amp; Contributors</h2>
+    <div class="team-grid">
+    <div class="team-card">
+     <div class="team-avatar">
+    <img src="{{ url_for('static', filename='images/pankaj karhade image.png') }}" alt="Pankaj Karhade" class="team-avatar-img">
+     </div>
+     <h3>Pankaj Karhade</h3>
+      <p><strong>AI-ML Engineer</strong></p>
+      <div class="team-links"><a href="https://www.linkedin.com/in/pankaj-karhade/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> <a href="https://github.com/pankajkarhade" target="_blank" rel="noopener noreferrer">💻 GitHub</a> <a href="https://share.streamlit.io/user/pankajkarhade" target="_blank" rel="noopener noreferrer">📊 Streamlit</a> <a href="mailto:mr.pankajkarhade@gmail.com">📧 Gmail</a>
+      </div>
+     </div>
+    <div class="team-card">
+     <div class="team-avatar">
+    <img src="{{ url_for('static', filename='images/gayatri jadhav.jpeg') }}" alt="Gayatri Jadhav" class="team-avatar-img">
+     </div>
+     <h3>Gayatri Jadhav</h3>
+      <p><strong>AI-ML Engineer</strong></p>
+      <div class="team-links"><a href="https://www.linkedin.com/in/gayatri-jadhav-70a980259" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> <a href="https://github.com/gayatrijadhav507" target="_blank" rel="noopener noreferrer">💻 GitHub</a> <a href="mailto:jadhavgayatri1803@gmail.com">📧 Gmail</a>
+      </div>
+     </div>
+    <div class="team-card">
+     <div class="team-avatar">
+    <img src="{{ url_for('static', filename='images/harish patil.jpeg') }}" alt="Harish Patil" class="team-avatar-img">
+     </div>
+     <h3>Harish Patil</h3>
+      <p><strong>AI-ML Engineer</strong></p>
+      <div class="team-links"><a href="https://www.linkedin.com/in/harish-patil-46a576330" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> <a href="https://github.com/Patilharish477" target="_blank" rel="noopener noreferrer">💻 GitHub</a> <a href="mailto:Patilharish477@gmail.com">📧 Gmail</a>
+      </div>
+     </div>
+    <div class="team-card">
+     <div class="team-avatar">
+    <img src="{{ url_for('static', filename='images/praful rasal.jpeg') }}" alt="Praful Rasal" class="team-avatar-img">
+     </div>
+     <h3>Praful Rasal</h3>
+      <p><strong>AI-ML Engineer</strong></p>
+      <div class="team-links"><a href="https://www.linkedin.com/in/praful-rasal-410692330?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a> <a href="https://github.com/prafulrasal" target="_blank" rel="noopener noreferrer">💻 GitHub</a> <a href="mailto:prafulrasal12@gmail.com">📧 Gmail</a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Footer -->
+  <footer class="footer">
+   <div class="container">
+    <div class="disclaimer"><strong>⚠️ RESEARCH PROJECT DISCLAIMER</strong><br>
+      This is a research project on Explainable AI for kidney transplant prediction. The XAI models and predictions shown are for academic research purposes only and should not be used for actual medical decisions. All clinical decisions must be made by qualified healthcare professionals. This system is designed to assist and explain AI predictions, not replace medical expertise.
+    </div>
+    <div class="footer-content">
+     <div id="footer-text">
+      © 2025 X-AI Research Team: Pankaj Karhade, Gayatri Jadhav, Harish Patil, Praful Rasal | All Rights Reserved.<br>
+       Research project on explainable AI — not for clinical use without proper validation.
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script>
+        // Configuration object for editable features
+        const defaultConfig = {
+            site_title: "X-AI Kidney Transplant Predictor",
+            project_title: "XAI-Driven Kidney Transplant Prediction (X-AI)",
+            hero_subtitle: "Explainable AI Revolutionizing Kidney Transplants",
+            footer_text: "© 2025 X-AI Research Team: Pankaj Karhade, Gayatri Jadhav, Harish Patil, Praful Rasal | All Rights Reserved.",
+            background_color: "#e8f4fd",
+            surface_color: "#ffffff",
+            text_color: "#333333",
+            primary_action_color: "#1976d2",
+            secondary_action_color: "#42a5f5",
+            font_family: "Poppins",
+            font_size: 16
+        };
+
+        let config = { ...defaultConfig };
+
+
+
+        // Element SDK implementation
+        async function onConfigChange(newConfig) {
+            // Update site title
+            const siteTitleElement = document.getElementById('site-title');
+            if (siteTitleElement) {
+                siteTitleElement.textContent = newConfig.site_title || defaultConfig.site_title;
+            }
+
+            // Update project title
+            const projectTitleElement = document.getElementById('project-title');
+            if (projectTitleElement) {
+                projectTitleElement.textContent = newConfig.project_title || defaultConfig.project_title;
+            }
+
+            // Update hero subtitle
+            const heroSubtitleElement = document.getElementById('hero-subtitle');
+            if (heroSubtitleElement) {
+                heroSubtitleElement.textContent = newConfig.hero_subtitle || defaultConfig.hero_subtitle;
+            }
+
+            // Update footer text
+            const footerTextElement = document.getElementById('footer-text');
+            if (footerTextElement) {
+                footerTextElement.innerHTML = (newConfig.footer_text || defaultConfig.footer_text) + '<br>Research project on explainable AI — not for clinical use without proper validation.';
+            }
+
+            // Apply colors
+            const backgroundColor = newConfig.background_color || defaultConfig.background_color;
+            const surfaceColor = newConfig.surface_color || defaultConfig.surface_color;
+            const textColor = newConfig.text_color || defaultConfig.text_color;
+            const primaryActionColor = newConfig.primary_action_color || defaultConfig.primary_action_color;
+            const secondaryActionColor = newConfig.secondary_action_color || defaultConfig.secondary_action_color;
+
+            document.body.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, #ffffff 100%)`;
+            document.body.style.color = textColor;
+
+            // Update hero background
+            const heroSection = document.querySelector('.hero');
+            if (heroSection) {
+                heroSection.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, #bbdefb 50%, #ffffff 100%)`;
+            }
+
+            // Apply font
+            const customFont = newConfig.font_family || defaultConfig.font_family;
+            const baseFontStack = 'sans-serif';
+            document.body.style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+            // Apply font size
+            const baseSize = newConfig.font_size || defaultConfig.font_size;
+            document.body.style.fontSize = `${baseSize}px`;
+            
+            // Scale headings proportionally
+            const h1Elements = document.querySelectorAll('h1');
+            h1Elements.forEach(el => el.style.fontSize = `${baseSize * 1.9}px`);
+            
+            const h2Elements = document.querySelectorAll('h2');
+            h2Elements.forEach(el => el.style.fontSize = `${baseSize * 1.6}px`);
+            
+            const h3Elements = document.querySelectorAll('h3');
+            h3Elements.forEach(el => el.style.fontSize = `${baseSize * 1.3}px`);
+        }
+
+        // Risk Prediction Functions
+        function recalculateRisk() {
+            // Get input values
+            const donorAge = parseInt(document.getElementById('donor-age').value);
+            const recipientAge = parseInt(document.getElementById('recipient-age').value);
+            const donorGFR = parseInt(document.getElementById('donor-gfr').value);
+            const hlaMatch = parseInt(document.getElementById('hla-match').value);
+            const recipientComorbidities = document.getElementById('recipient-comorbidities').value;
+            const previousTransplant = document.getElementById('previous-transplant').value;
+            const donorBloodType = document.getElementById('donor-blood-type').value;
+            const recipientBloodType = document.getElementById('recipient-blood-type').value;
+            const donorHLA = document.getElementById('donor-hla').value;
+            const recipientHLA = document.getElementById('recipient-hla').value;
+            const donorHistory = document.getElementById('donor-history').value;
+            const donorType = document.getElementById('donor-type').value;
+            const dialysisMonths = parseInt(document.getElementById('dialysis-months').value);
+
+            // Calculate risk (simplified algorithm for demo)
+            const survivalRate = calculateSurvivalRate({
+                donorAge, recipientAge, donorGFR, hlaMatch, recipientComorbidities,
+                previousTransplant, donorBloodType, recipientBloodType, donorHLA,
+                recipientHLA, donorHistory, donorType, dialysisMonths
+            });
+
+            const complicationRate = calculateComplicationRate({
+                donorAge, recipientAge, donorGFR, hlaMatch, recipientComorbidities,
+                previousTransplant, donorBloodType, recipientBloodType, donorHLA,
+                recipientHLA, donorHistory, donorType, dialysisMonths
+            });
+
+            // Update results
+            document.getElementById('survival-rate').textContent = `${survivalRate}%`;
+            document.getElementById('complication-rate').textContent = `${complicationRate}%`;
+
+            // Update factor contributions
+            updateFactorContributions({
+                donorAge, recipientAge, donorGFR, hlaMatch, recipientComorbidities,
+                previousTransplant, donorBloodType, recipientBloodType, donorHLA,
+                recipientHLA, donorHistory, donorType, dialysisMonths
+            });
+
+            // Update XAI chart
+            updateXAIChart({
+                donorAge, recipientAge, donorGFR, hlaMatch, recipientComorbidities,
+                previousTransplant, donorBloodType, recipientBloodType, donorHLA,
+                recipientHLA, donorHistory, donorType, dialysisMonths
+            });
+        }
+
+        function calculateSurvivalRate(inputs) {
+            let baseRate = 85;
+            
+            // Age factors
+            if (inputs.donorAge < 40) baseRate += 5;
+            else if (inputs.donorAge > 60) baseRate -= 8;
+            
+            if (inputs.recipientAge < 50) baseRate += 3;
+            else if (inputs.recipientAge > 65) baseRate -= 10;
+            
+            // GFR factor
+            if (inputs.donorGFR > 90) baseRate += 8;
+            else if (inputs.donorGFR < 60) baseRate -= 12;
+            
+            // HLA match
+            baseRate += inputs.hlaMatch * 2;
+            
+            // Blood type compatibility
+            const compatible = checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType);
+            if (compatible) baseRate += 5;
+            else baseRate -= 15;
+            
+            // Comorbidities
+            if (inputs.recipientComorbidities === 'None') baseRate += 3;
+            else if (inputs.recipientComorbidities === 'Multiple') baseRate -= 8;
+            else baseRate -= 4;
+            
+            // Donor type
+            if (inputs.donorType === 'Living') baseRate += 10;
+            
+            // Dialysis time
+            if (inputs.dialysisMonths < 12) baseRate += 2;
+            else if (inputs.dialysisMonths > 36) baseRate -= 6;
+            
+            return Math.max(60, Math.min(100, baseRate));
+        }
+
+        function calculateComplicationRate(inputs) {
+            let baseRate = 15;
+            
+            // Age factors
+            if (inputs.recipientAge > 65) baseRate += 8;
+            if (inputs.donorAge > 60) baseRate += 5;
+            
+            // GFR factor
+            if (inputs.donorGFR < 60) baseRate += 10;
+            
+            // HLA mismatch
+            baseRate += (6 - inputs.hlaMatch) * 2;
+            
+            // Blood type incompatibility
+            const compatible = checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType);
+            if (!compatible) baseRate += 12;
+            
+            // Comorbidities
+            if (inputs.recipientComorbidities === 'Multiple') baseRate += 10;
+            else if (inputs.recipientComorbidities !== 'None') baseRate += 5;
+            
+            // Previous transplant
+            if (inputs.previousTransplant === 'Yes') baseRate += 8;
+            
+            // Dialysis time
+            if (inputs.dialysisMonths > 36) baseRate += 6;
+            
+            return Math.max(1, Math.min(50, baseRate));
+        }
+
+        function checkBloodCompatibility(donor, recipient) {
+            const compatibility = {
+                'O': ['O', 'A', 'B', 'AB'],
+                'A': ['A', 'AB'],
+                'B': ['B', 'AB'],
+                'AB': ['AB']
+            };
+            return compatibility[donor] && compatibility[donor].includes(recipient);
+        }
+
+        function updateFactorContributions(inputs) {
+            const survivalFactors = [
+                { label: 'Recipient age (' + inputs.recipientAge + ')', value: inputs.recipientAge < 50 ? '+5.0%' : '-3.0%', positive: inputs.recipientAge < 50 },
+                { label: 'Donor age (' + inputs.donorAge + ')', value: inputs.donorAge < 40 ? '+4.0%' : '-2.0%', positive: inputs.donorAge < 40 },
+                { label: 'Donor GFR (' + inputs.donorGFR + ')', value: inputs.donorGFR > 90 ? '+5.0%' : '-3.0%', positive: inputs.donorGFR > 90 },
+                { label: 'HLA match (' + inputs.hlaMatch + '/6)', value: '+' + (inputs.hlaMatch * 0.5).toFixed(1) + '%', positive: true },
+                { label: 'ABO compatibility (' + inputs.donorBloodType + ' → ' + inputs.recipientBloodType + ')', value: checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType) ? '+2.0%' : '-8.0%', positive: checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType) },
+                { label: 'HLA typing (' + inputs.donorHLA + ' vs ' + inputs.recipientHLA + ')', value: inputs.donorHLA === inputs.recipientHLA ? '+3.0%' : '+1.5%', positive: true },
+                { label: 'Donor history (' + inputs.donorHistory + ')', value: inputs.donorHistory === 'Healthy' ? '+2.0%' : '-1.0%', positive: inputs.donorHistory === 'Healthy' },
+                { label: 'Recipient comorbidities (' + inputs.recipientComorbidities + ')', value: inputs.recipientComorbidities === 'None' ? '+1.0%' : '-2.0%', positive: inputs.recipientComorbidities === 'None' },
+                { label: 'Donor type (' + inputs.donorType.toLowerCase() + ')', value: inputs.donorType === 'Living' ? '+6.0%' : '+0.0%', positive: inputs.donorType === 'Living' },
+                { label: 'Time on dialysis (' + inputs.dialysisMonths + ' mo)', value: inputs.dialysisMonths < 12 ? '+1.0%' : '-1.5%', positive: inputs.dialysisMonths < 12 }
+            ];
+
+            const complicationFactors = [
+                { label: 'Recipient age (' + inputs.recipientAge + ')', value: inputs.recipientAge > 65 ? '+4.0%' : '-2.0%', positive: inputs.recipientAge <= 65 },
+                { label: 'Donor age (' + inputs.donorAge + ')', value: inputs.donorAge > 60 ? '+3.2%' : '-1.5%', positive: inputs.donorAge <= 60 },
+                { label: 'Donor GFR (' + inputs.donorGFR + ')', value: inputs.donorGFR > 90 ? '-4.0%' : '+2.0%', positive: inputs.donorGFR > 90 },
+                { label: 'HLA match (' + inputs.hlaMatch + '/6)', value: '-' + (inputs.hlaMatch * 0.3).toFixed(1) + '%', positive: true },
+                { label: 'ABO compatibility (' + inputs.donorBloodType + ' → ' + inputs.recipientBloodType + ')', value: checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType) ? '-1.6%' : '+6.0%', positive: checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType) },
+                { label: 'HLA typing (' + inputs.donorHLA + ' vs ' + inputs.recipientHLA + ')', value: inputs.donorHLA === inputs.recipientHLA ? '-2.0%' : '-1.2%', positive: true },
+                { label: 'Donor history (' + inputs.donorHistory + ')', value: inputs.donorHistory === 'Healthy' ? '-1.6%' : '+1.0%', positive: inputs.donorHistory === 'Healthy' },
+                { label: 'Recipient comorbidities (' + inputs.recipientComorbidities + ')', value: inputs.recipientComorbidities === 'None' ? '-0.8%' : '+2.5%', positive: inputs.recipientComorbidities === 'None' },
+                { label: 'Donor type (' + inputs.donorType.toLowerCase() + ')', value: inputs.donorType === 'Living' ? '-4.8%' : '+0.0%', positive: inputs.donorType === 'Living' },
+                { label: 'Time on dialysis (' + inputs.dialysisMonths + ' mo)', value: inputs.dialysisMonths < 12 ? '-0.8%' : '+1.2%', positive: inputs.dialysisMonths < 12 }
+            ];
+
+            renderFactorChart('survival-contributions', survivalFactors);
+            renderFactorChart('complication-contributions', complicationFactors);
+        }
+
+        function renderFactorChart(containerId, factors) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+            
+            factors.forEach(factor => {
+                const factorBar = document.createElement('div');
+                factorBar.className = `factor-bar ${factor.positive ? 'positive' : 'negative'}`;
+                
+                // Calculate visual bar width (max 100px)
+                const maxValue = 8; // Maximum expected absolute value
+                const value = parseFloat(factor.value.replace('%', '').replace('+', '').replace('-', ''));
+                const barWidth = Math.min((Math.abs(value) / maxValue) * 100, 100);
+                
+                factorBar.innerHTML = `
+                    <div class="factor-label">${factor.label}</div>
+                    <div class="factor-visual">
+                        <div class="factor-visual-bar" style="
+                            width: ${barWidth}px;
+                            background: ${factor.positive ? '#2e7d32' : '#d32f2f'};
+                            ${factor.positive ? 'left: 0' : 'right: 0'};
+                        "></div>
+                    </div>
+                    <div class="factor-value">${factor.value}</div>
+                `;
+                
+                container.appendChild(factorBar);
+            });
+        }
+
+        function updateXAIChart(inputs) {
+            const xaiFactors = [
+                { label: 'Donor type (living)', value: inputs.donorType === 'Living' ? 6 : 0 },
+                { label: 'Recipient age (' + inputs.recipientAge + ')', value: inputs.recipientAge < 50 ? 5 : -3 },
+                { label: 'Donor GFR (' + inputs.donorGFR + ')', value: inputs.donorGFR > 90 ? 5 : -3 },
+                { label: 'Donor age (' + inputs.donorAge + ')', value: inputs.donorAge < 40 ? 4 : -2 },
+                { label: 'ABO compatibility(' + inputs.donorBloodType + ' → ' + inputs.recipientBloodType + ')', value: checkBloodCompatibility(inputs.donorBloodType, inputs.recipientBloodType) ? 2 : -8 },
+                { label: 'Donor history (' + inputs.donorHistory + ')', value: inputs.donorHistory === 'Healthy' ? 2 : -1 },
+                { label: 'HLA match (' + inputs.hlaMatch + '/6)', value: inputs.hlaMatch * 0.5 },
+                { label: 'HLA typing (' + inputs.donorHLA + ' vs ' + inputs.recipientHLA + ')', value: inputs.donorHLA === inputs.recipientHLA ? 3 : 1.5 },
+                { label: 'Recipientcomorbidities(' + inputs.recipientComorbidities + ')', value: inputs.recipientComorbidities === 'None' ? 1 : -2 },
+                { label: 'Time on dialysis (' + inputs.dialysisMonths + ' mo)', value: inputs.dialysisMonths < 12 ? 1 : -1.5 }
+            ];
+
+            // Sort by absolute value, most impactful at bottom
+            xaiFactors.sort((a, b) => Math.abs(a.value) - Math.abs(b.value));
+
+            const container = document.getElementById('xai-chart');
+            container.innerHTML = '';
+            
+            // Create scale
+            const scaleDiv = document.createElement('div');
+            scaleDiv.style.cssText = 'display: flex; justify-content: space-between; margin-bottom: 1rem; font-size: 0.8rem; color: #666;';
+            scaleDiv.innerHTML = '<span>-6%</span><span>-3%</span><span>0%</span><span>3%</span><span>6%</span>';
+            container.appendChild(scaleDiv);
+            
+            xaiFactors.forEach(factor => {
+                const factorDiv = document.createElement('div');
+                factorDiv.style.cssText = 'display: flex; align-items: center; margin-bottom: 0.5rem; font-size: 0.9rem;';
+                
+                const maxValue = 6;
+                const barWidth = Math.abs(factor.value) / maxValue * 40; // Max 40% width
+                const isPositive = factor.value >= 0;
+                
+                factorDiv.innerHTML = `
+                    <div style="flex: 1; text-align: right; padding-right: 1rem;">${factor.label}</div>
+                    <div style="width: 40%; position: relative; height: 20px; background: #f0f0f0; border-radius: 10px;">
+                        <div style="
+                            position: absolute;
+                            ${isPositive ? 'left: 50%' : 'right: 50%'};
+                            top: 0;
+                            height: 100%;
+                            width: ${barWidth}%;
+                            background: ${isPositive ? '#2e7d32' : '#d32f2f'};
+                            border-radius: 10px;
+                        "></div>
+                        <div style="position: absolute; right: -30px; top: 50%; transform: translateY(-50%); font-weight: 600; color: ${isPositive ? '#2e7d32' : '#d32f2f'};">
+                            ${factor.value > 0 ? '+' : ''}${factor.value}%
+                        </div>
+                    </div>
+                `;
+                
+                container.appendChild(factorDiv);
+            });
+        }
+
+        function downloadPDF() {
+            // Create a simple text-based report
+            const donorAge = document.getElementById('donor-age').value;
+            const recipientAge = document.getElementById('recipient-age').value;
+            const survivalRate = document.getElementById('survival-rate').textContent;
+            const complicationRate = document.getElementById('complication-rate').textContent;
+            
+            const reportContent = `
+XAI Kidney Transplant Risk Prediction Report
+==========================================
+
+Patient Information:
+- Donor Age: ${donorAge}
+- Recipient Age: ${recipientAge}
+- Donor GFR: ${document.getElementById('donor-gfr').value}
+- HLA Match: ${document.getElementById('hla-match').value}/6
+- Blood Types: ${document.getElementById('donor-blood-type').value} → ${document.getElementById('recipient-blood-type').value}
+
+Prediction Results:
+- Estimated Graft Survival: ${survivalRate}
+- Complication Risk: ${complicationRate}
+
+Generated on: ${new Date().toLocaleDateString()}
+
+DISCLAIMER: This is a research tool for educational purposes only. 
+All clinical decisions must be made by qualified healthcare professionals.
+            `;
+            
+            // Create and download the file
+            const blob = new Blob([reportContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `kidney_transplant_prediction_${new Date().toISOString().split('T')[0]}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+        }
+
+        // Initialize predictions on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            recalculateRisk();
+        });
+
+        // Initialize Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities: (config) => ({
+                    recolorables: [
+                        {
+                            get: () => config.background_color || defaultConfig.background_color,
+                            set: (value) => {
+                                config.background_color = value;
+                                window.elementSdk.setConfig({ background_color: value });
+                            }
+                        },
+                        {
+                            get: () => config.surface_color || defaultConfig.surface_color,
+                            set: (value) => {
+                                config.surface_color = value;
+                                window.elementSdk.setConfig({ surface_color: value });
+                            }
+                        },
+                        {
+                            get: () => config.text_color || defaultConfig.text_color,
+                            set: (value) => {
+                                config.text_color = value;
+                                window.elementSdk.setConfig({ text_color: value });
+                            }
+                        },
+                        {
+                            get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                            set: (value) => {
+                                config.primary_action_color = value;
+                                window.elementSdk.setConfig({ primary_action_color: value });
+                            }
+                        },
+                        {
+                            get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+                            set: (value) => {
+                                config.secondary_action_color = value;
+                                window.elementSdk.setConfig({ secondary_action_color: value });
+                            }
+                        }
+                    ],
+                    borderables: [],
+                    fontEditable: {
+                        get: () => config.font_family || defaultConfig.font_family,
+                        set: (value) => {
+                            config.font_family = value;
+                            window.elementSdk.setConfig({ font_family: value });
+                        }
+                    },
+                    fontSizeable: {
+                        get: () => config.font_size || defaultConfig.font_size,
+                        set: (value) => {
+                            config.font_size = value;
+                            window.elementSdk.setConfig({ font_size: value });
+                        }
+                    }
+                }),
+                mapToEditPanelValues: (config) => new Map([
+                    ["site_title", config.site_title || defaultConfig.site_title],
+                    ["project_title", config.project_title || defaultConfig.project_title],
+                    ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+                    ["footer_text", config.footer_text || defaultConfig.footer_text]
+                ])
+            });
+        }
+    </script>
+    <script src="{{ url_for('static', filename='api-integration.js') }}"></script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9959a676d782b1e7',t:'MTc2MTY0NjI5OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
